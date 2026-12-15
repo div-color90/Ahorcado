@@ -40,7 +40,7 @@ UI (Compose) → ViewModel (StateFlow) → Datos (Set en memoria)
 
 ## Cómo ejecutarlo
 
-1. Clona el repositorio: `git clone [URL del repositorio]`
+1. Clona el repositorio: `https://github.com/div-color90/Ahorcado.git`
 2. Ábrelo con Android Studio (versión reciente).
 3. Espera a que Gradle sincronice (puede pedir instalar el SDK 36).
 4. Elige un emulador o un móvil con Android 7.0 (API 24) o superior.
