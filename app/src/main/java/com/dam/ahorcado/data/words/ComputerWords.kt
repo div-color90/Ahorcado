@@ -1,0 +1,9 @@
+package com.dam.ahorcado.data.words
+
+val computerWords: Set<String> = setOf(
+    "TECLADO", "COMPILADOR", "ALGORITMO", "PROCESADOR", "MONITOR",
+    "PROGRAMA", "NAVEGADOR", "SERVIDOR", "VARIABLE", "FUNCION",
+    "BUCLE", "PANTALLA", "ROUTER", "MEMORIA", "ARCHIVO",
+    "CARPETA", "CONTRASENA", "DESCARGA", "INTERNET", "BINARIO",
+    "PIXEL", "IMPRESORA", "ORDENADOR", "SOFTWARE"
+)
